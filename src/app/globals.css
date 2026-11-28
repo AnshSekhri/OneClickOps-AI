@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 250 250 249; --surface: 255 255 255; --line: 231 229 228;
+  --ink: 28 25 23; --ink-soft: 87 83 78; --ink-mute: 120 113 108;
+  --brand: 79 70 229; --brand-text: 67 56 202; --brand-tint: 238 242 255;
+  --s50: 250 250 249; --s100: 245 245 244;
+}
+.dark {
+  --bg: 12 10 9; --surface: 23 21 20; --line: 48 44 42;
+  --ink: 250 250 249; --ink-soft: 214 211 209; --ink-mute: 161 155 150;
+  --brand: 99 102 241; --brand-text: 165 180 252; --brand-tint: 30 27 75;
+  --s50: 33 30 28; --s100: 41 37 35;
+  color-scheme: dark;
+}
+.dark .bg-amber-50 { background: #2e2108; } .dark .text-amber-900, .dark .text-amber-900\/80 { color: #fde68a; }
+.dark .border-amber-200, .dark .border-amber-300 { border-color: #78530f; }
+.dark .bg-red-50 { background: #321313; } .dark .text-red-900 { color: #fecaca; } .dark .border-red-200 { border-color: #7f1d1d; }
+.dark .bg-green-50 { background: #0f2a1a; } .dark .text-indigo-900 { color: #c7d2fe; } .dark .border-indigo-100 { border-color: #312e81; }
+.dark .hover\:bg-red-50:hover { background: #321313; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-bg text-ink font-sans; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+  ::selection { background: rgb(var(--brand) / 0.25); }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-brand text-white hover:opacity-90; }
+  .btn-secondary { @apply btn border border-line bg-surface text-ink hover:bg-stone-50; }
+  .btn-ghost { @apply btn text-ink-soft hover:bg-stone-100; }
+  .btn-danger { @apply btn border border-red-200 bg-surface text-bad hover:bg-red-50; }
+  .card { @apply rounded-xl border border-line bg-surface shadow-sm shadow-black/[0.03]; }
+  .grad-text { @apply bg-gradient-to-r from-brand via-violet-500 to-fuchsia-500 bg-[length:200%_auto] bg-clip-text text-transparent animate-shimmer; }
+  .input { @apply w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm placeholder:text-ink-mute focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20; }
+  .th { @apply px-3 py-2 text-left text-xs font-medium uppercase tracking-wide text-ink-mute; }
+  .td { @apply px-3 py-2 text-sm; }
+}
+
+@media print {
+  aside, [role="tablist"], .btn, .btn-secondary, .btn-primary, .btn-ghost, header { display: none !important; }
+  main { padding: 0 !important; }
+  body { background: #fff !important; color: #000 !important; }
+  .card { box-shadow: none !important; break-inside: avoid; }
+}

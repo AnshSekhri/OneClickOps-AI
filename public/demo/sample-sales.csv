@@ -1,0 +1,415 @@
+Order ID,Order Date,Customer,Email,Region,Product,Qty,Total,Status
+ORD-1228,2026-06-24,Juniper Networks,orders@junipernetworks39.example,East,Starter Plan,1,690,Refunded
+ORD-1251,06/17/2026,Lumen Health,orders@lumenhealth5.example,south ,Pro Plan,2,5520,Completed
+ORD-1241,2026-06-17,Cobalt Works,orders@cobaltworks25.example,East,Pro Plan,1,"$2,760.00",Completed
+ORD-1144,04/23/2026,Cobalt Works,orders@cobaltworks10.example,West,Support Add-on,3,981,Completed
+ORD-1165,2026-04-02,Solstice Systems,orders@solsticesystems1.example,North,Enterprise,3,"$58,860.00",Completed
+ORD-1384,2026-10-09,Tidewater Works,orders@tidewaterworks34.example,South,Pro Plan,1,"$3,048.00",Completed
+ORD-1107,03/15/2026,Tidewater Labs,orders@tidewaterlabs9.example,North,Support Add-on,1,318,Completed
+ORD-1067,2026-02-21,Beacon Analytics,orders@beaconanalytics36.example,North,Support Add-on,1,$309.00,Completed
+ORD-1412,2026-10-02,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,"$1,524.00",Cancelled
+ORD-1091,2026-03-18,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,2,"$1,272.00",Completed
+ORD-1030,01/20/2026,Orchid Works,orders@orchidworks3.example,East,Pro Plan,2,"$4,800.00",Completed
+ORD-1237,2026-06-23,Lumen Logistics,orders@lumenlogistics41.example,North,Starter Plan,3,2070,Completed
+ORD-1222,06/25/2026,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,2,1380,Pending
+ORD-1283,2026-07-15,Atlas Works,orders@atlasworks26.example,East,Enterprise,2,42480,Completed
+ORD-1305,2026-08-13,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,"$2,904.00",Completed
+ORD-1226,06/15/2026,Beacon Health,orders@beaconhealth20.example,West,Starter Plan,1,$690.00,Completed
+ORD-1409,2026-10-21,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,"$6,096.00",Completed
+ORD-1239,2026-06-16,Lumen Logistics,orders@lumenlogistics41.example,North,Pro Plan,2,5520,Completed
+ORD-1362,2026-09-14,Juniper Systems,orders@junipersystems4.example,North,Pro Plan,1,"$2,976.00",Cancelled
+ORD-1279,2026-07-24,Orchid Works,orders@orchidworks3.example,East,Pro Plan,3,"$8,496.00",Completed
+ORD-1364,2026-09-20,Solstice Systems,orders@solsticesystems1.example,north ,Pro Plan,2,"$5,952.00",Completed
+ORD-1047,2026-02-16,Solstice Systems,orders@solsticesystems1.example,North,Enterprise,2,37080,Completed
+ORD-1105,2026-03-06,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,1,$636.00,Completed
+ORD-1095,2026-03-24,Meridian Labs,orders@meridianlabs11.example,West,Support Add-on,1,318,Completed
+ORD-1059,02/27/2026,Juniper Systems,orders@junipersystems4.example,North,Starter Plan,1,$618.00,Completed
+ORD-1216,2026-06-16,Solstice Retail,orders@solsticeretail30.example,East,Support Add-on,3,1035,Completed
+ORD-1019,2026-01-06,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,3,"$7,200.00",Refunded
+ORD-1341,09/23/2026,Northwind Analytics,orders@northwindanalytics7.example,North,Pro Plan,2,"$5,952.00",Completed
+ORD-1109,03/08/2026,Juniper Networks,orders@junipernetworks39.example,,Starter Plan,1,$636.00,Completed
+ORD-1406,10/02/2026,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,2,"$1,524.00",Completed
+ORD-1227,2026-06-20,Harbor Logistics,orders@harborlogistics17.example,West,Support Add-on,3,"$1,035.00",Completed
+ORD-1104,2026-03-19,Redwood Labs,orders@redwoodlabs0.example,north ,Starter Plan,2,"$1,272.00",Completed
+ORD-1322,2026-08-15,Harbor Logistics,orders@harborlogistics17.example,West,Starter Plan,2,1452,Completed
+ORD-1209,2026-05-23,Beacon Health,orders@beaconhealth20.example,West,Pro Plan,1,2688,Completed
+ORD-1276,2026-07-05,Northwind Analytics,orders@northwindanalytics7.example,North,Starter Plan,1,$708.00,Completed
+ORD-1326,2026-08-11,Harbor Logistics,orders@harborlogistics17.example,West,Starter Plan,1,$726.00,Cancelled
+ORD-1386,10/25/2026,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,2,6096,Completed
+ORD-1383,10/17/2026,Redwood Labs,orders@redwoodlabs0.example,North,Support Add-on,1,$381.00,Cancelled
+ORD-1181,2026-05-03,Beacon Analytics,orders@beaconanalytics36.example,North,Pro Plan,2,"$5,376.00",Completed
+ORD-1327,08/04/2026,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,$726.00,Completed
+ORD-1089,2026-03-12,Redwood Networks,orders@redwoodnetworks27.example,South,Enterprise,2,"$38,160.00",Completed
+ORD-1167,2026-04-14,Summit Capital,orders@summitcapital12.example,North,Starter Plan,2,"$1,308.00",Completed
+ORD-1400,2026-10-10,Orchid Works,orders@orchidworks3.example,East,Enterprise,3,"$68,580.00",Completed
+ORD-1138,2026-04-13,Tidewater Works,orders@tidewaterworks28.example,West,Support Add-on,2,654,Completed
+ORD-1034,2026-01-08,Harbor Health,orders@harborhealth6.example,South,Pro Plan,1,2400,Completed
+ORD-1300,2026-08-03,Cobalt Works,orders@cobaltworks25.example,east ,Pro Plan,3,"$8,712.00",Completed
+ORD-1259,2026-07-17,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,1,708,Completed
+ORD-1267,2026-07-21,Cobalt Works,orders@cobaltworks25.example,East,Pro Plan,2,"$5,664.00",Completed
+ORD-1103,2026-03-25,Redwood Labs,orders@redwoodlabs0.example,North,Enterprise,3,"$57,240.00",Refunded
+ORD-1372,2026-09-17,Orchid Works,orders@orchidworks3.example,East,Enterprise,1,22320,Completed
+ORD-1082,2026-02-12,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,2,"$1,236.00",Completed
+ORD-1294,2026-08-24,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,3,"$8,712.00",Completed
+ORD-1258,2026-07-11,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,3,"$63,720.00",Completed
+ORD-1136,2026-04-03,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,3,"$7,848.00",Completed
+ORD-1403,2026-10-15,Redwood Labs,orders@redwoodlabs0.example,North,Support Add-on,1,$381.00,Completed
+ORD-1024,2026-01-22,Granite Labs,orders@granitelabs8.example,East,Support Add-on,1,300,Completed
+ORD-1246,2026-06-14,Northwind Logistics,orders@northwindlogistics38.example,West,Pro Plan,3,8280,Completed
+ORD-1400,2026-10-10,Orchid Works,orders@orchidworks3.example,East,Enterprise,3,"$68,580.00",Completed
+ORD-1224,06/09/2026,Solstice Systems,orders@solsticesystems1.example,,Pro Plan,3,8280,Completed
+ORD-1148,2026-04-15,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,1,$327.00,Completed
+ORD-1020,2026-01-16,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,"$4,800.00",Completed
+ORD-1397,2026-10-25,Atlas Labs,orders@atlaslabs18.example,East,Starter Plan,1,762,Completed
+ORD-1134,2026-04-24,Solstice Retail,orders@solsticeretail30.example,East,Support Add-on,2,$654.00,Completed
+ORD-1030,01/20/2026,Orchid Works,orders@orchidworks3.example,East,Pro Plan,2,"$4,800.00",Completed
+ORD-1268,2026-07-01,Silverline Capital,orders@silverlinecapital40.example,East,Pro Plan,3,"$8,496.00",Completed
+ORD-1013,01/03/2026,Juniper Systems,orders@junipersystems4.example,North,Support Add-on,3,$900.00,Completed
+ORD-1198,2026-05-17,Beacon Health,orders@beaconhealth20.example,West,Starter Plan,3,"$2,016.00",Completed
+ORD-1124,03/07/2026,Kestrel Works,orders@kestrelworks2.example,north ,Pro Plan,2,"$5,088.00",Completed
+ORD-1231,2026-06-07,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,2,"$1,380.00",Completed
+ORD-1007,2026-01-17,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,1,$300.00,Completed
+ORD-1106,2026-03-23,Redwood Labs,orders@redwoodlabs0.example,North,Support Add-on,2,$636.00,Completed
+ORD-1042,2026-02-24,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,2,4944,Completed
+ORD-1263,2026-07-05,Silverline Capital,orders@silverlinecapital40.example,East,Starter Plan,3,"$2,124.00",Completed
+ORD-1393,2026-10-23,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,2,1524,Completed
+ORD-1338,2026-09-02,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,3,"$8,928.00",Completed
+ORD-1253,2026-07-15,Orchid Works,orders@orchidworks3.example,east ,Pro Plan,1,2832,Completed
+ORD-1137,04/09/2026,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,"$95,000.00",Completed
+ORD-1015,01/27/2026,Orchid Works,orders@orchidworks3.example,,Support Add-on,3,$900.00,Completed
+ORD-1369,2026-09-07,Orchid Works,orders@orchidworks3.example,east ,Starter Plan,2,"$1,488.00",Completed
+ORD-1008,2026-01-12,Silverline Logistics,orders@silverlinelogistics29.example,East,Starter Plan,2,"$1,200.00",Cancelled
+ORD-1311,2026-08-10,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,726,Completed
+ORD-1197,2026-05-24,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,2,"$5,376.00",Completed
+ORD-1303,2026-08-12,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,"$2,178.00",Completed
+ORD-1043,2026-02-20,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,1,2472,Completed
+ORD-1293,2026-07-17,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,2,"$5,664.00",Completed
+ORD-1254,2026-07-05,Atlas Networks,orders@atlasnetworks24.example,West,Pro Plan,1,"$2,832.00",Pending
+ORD-1323,2026-08-25,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,1,$726.00,Refunded
+ORD-1129,2026-04-11,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,2,1308,Completed
+ORD-1027,2026-01-15,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,1,2400,Pending
+ORD-1358,2026-09-13,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,"$2,232.00",Pending
+ORD-1289,2026-07-27,Atlas Labs,orders@atlaslabs18.example,East,Enterprise,1,21240,Completed
+ORD-1147,04/05/2026,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,2,5232,Completed
+ORD-1125,2026-03-13,Beacon Health,orders@beaconhealth20.example,West,Starter Plan,2,1272,Completed
+ORD-1332,2026-08-25,Atlas Works,orders@atlasworks26.example,East,Pro Plan,1,"$2,904.00",Completed
+ORD-1189,2026-05-07,Orchid Works,orders@orchidworks3.example,east ,Pro Plan,2,"$5,376.00",Pending
+ORD-1155,2026-04-02,Orchid Works,orders@orchidworks3.example,East,Starter Plan,3,"$1,962.00",Completed
+ORD-1245,2026-06-11,Orchid Works,orders@orchidworks3.example,east ,Pro Plan,1,2760,Completed
+ORD-1152,2026-04-23,Redwood Labs,orders@redwoodlabs0.example,,Starter Plan,2,"$1,308.00",Refunded
+ORD-1002,2026-01-26,Beacon Systems,orders@beaconsystems15.example,east ,Support Add-on,3,$900.00,Refunded
+ORD-1112,2026-03-16,Lumen Health,orders@lumenhealth5.example,South,Pro Plan,1,"$2,544.00",Completed
+ORD-1164,2026-04-01,Atlas Works,orders@atlasworks26.example,East,Pro Plan,1,2616,Completed
+ORD-1133,2026-04-10,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,3,1962,Completed
+ORD-1060,2026-02-23,Redwood Labs,orders@redwoodlabs0.example,north ,Support Add-on,3,$927.00,Completed
+ORD-1178,05/20/2026,Meridian Labs,orders@meridianlabs23.example,North,Pro Plan,2,"$5,376.00",Completed
+ORD-1233,2026-06-25,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,3,"$62,100.00",Completed
+ORD-1288,2026-07-03,Northwind Logistics,orders@northwindlogistics38.example,West,Starter Plan,3,"$2,124.00",Refunded
+ORD-1373,2026-09-10,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,1,372,Completed
+ORD-1348,2026-09-22,Orchid Works,orders@orchidworks3.example,East,Support Add-on,3,1116,Completed
+ORD-1307,2026-08-20,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,3,"$8,712.00",Completed
+ORD-1146,2026-04-01,Juniper Networks,orders@junipernetworks39.example,East,Support Add-on,3,$981.00,Refunded
+ORD-1090,2026-03-22,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,1272,Completed
+ORD-1337,09/08/2026,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,2,"$5,952.00",Completed
+ORD-1308,08/27/2026,Juniper Systems,orders@junipersystems4.example,North,Starter Plan,3,2178,Completed
+ORD-1229,2026-06-08,Orchid Works,orders@orchidworks3.example,East,Support Add-on,2,690,Completed
+ORD-1272,07/25/2026,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,1,"$2,832.00",Completed
+ORD-1319,2026-08-08,Redwood Networks,orders@redwoodnetworks27.example,South,Starter Plan,2,"$1,452.00",Completed
+ORD-1310,08/08/2026,Cobalt Works,orders@cobaltworks25.example,East,Pro Plan,3,"$8,712.00",Completed
+ORD-1333,2026-08-10,Meridian Labs,orders@meridianlabs23.example,North,Starter Plan,3,2178,Completed
+ORD-1014,2026-01-03,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,600,Completed
+ORD-1196,05/23/2026,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,"$2,016.00",Completed
+ORD-1248,06/10/2026,Solstice Works,orders@solsticeworks37.example,North,Starter Plan,1,690,Completed
+ORD-1407,2026-10-17,Silverline Logistics,orders@silverlinelogistics29.example,East,Enterprise,3,68580,Completed
+ORD-1240,2026-06-27,Atlas Works,orders@atlasworks26.example,East,Starter Plan,2,"$1,380.00",Pending
+ORD-1094,2026-03-26,Redwood Labs,orders@redwoodlabs0.example,North,Support Add-on,1,$318.00,Completed
+ORD-1172,2026-05-06,Atlas Networks,orders@atlasnetworks24.example,West,Enterprise,3,"$60,480.00",Completed
+ORD-1391,2026-10-21,Orchid Works,orders@orchidworks3.example,East,Starter Plan,3,2286,Completed
+ORD-1401,2026-10-02,Tidewater Works,orders@tidewaterworks34.example,south ,Starter Plan,2,1524,Completed
+ORD-1149,2026-04-10,Silverline Capital,orders@silverlinecapital40.example,East,Starter Plan,1,654,Completed
+ORD-1269,2026-07-16,Orchid Works,orders@orchidworks3.example,East,Enterprise,1,"$21,240.00",Completed
+ORD-1168,05/08/2026,Orchid Works,orders@orchidworks3.example,East,Starter Plan,3,"$2,016.00",Completed
+ORD-1049,02/19/2026,Silverline Works,orders@silverlineworks13.example,North,Pro Plan,2,"$4,944.00",Completed
+ORD-1032,2026-01-09,Tidewater Works,orders@tidewaterworks28.example,West,Pro Plan,1,"$2,400.00",Completed
+ORD-1353,2026-09-12,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,2976,Completed
+ORD-1218,2026-06-19,Redwood Labs,orders@redwoodlabs0.example,,Support Add-on,1,345,Completed
+ORD-1211,2026-06-01,Redwood Labs,orders@redwoodlabs0.example,North,Enterprise,3,"$62,100.00",Completed
+ORD-1073,2026-02-17,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,2,"$4,944.00",Completed
+ORD-1162,2026-04-11,Beacon Health,orders@beaconhealth20.example,West,Pro Plan,2,"$5,232.00",Completed
+ORD-1085,2026-03-10,Orchid Works,orders@orchidworks3.example,East,Enterprise,1,"$19,080.00",Completed
+ORD-1298,2026-08-10,Orchid Works,orders@orchidworks3.example,East,Pro Plan,1,"$2,904.00",Completed
+ORD-1187,2026-05-21,Harbor Logistics,orders@harborlogistics17.example,West,Support Add-on,1,$336.00,Pending
+ORD-1205,2026-05-19,Lumen Logistics,orders@lumenlogistics41.example,North,Starter Plan,3,2016,Completed
+ORD-1261,2026-07-06,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,2124,Completed
+ORD-1141,2026-04-17,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,2,"$1,308.00",Completed
+ORD-1117,2026-03-05,Atlas Analytics,orders@atlasanalytics19.example,East,Support Add-on,1,$318.00,Completed
+ORD-1200,05/14/2026,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,3,"$2,016.00",Completed
+ORD-1286,2026-07-03,Tidewater Labs,orders@tidewaterlabs9.example,North,Starter Plan,2,"$1,416.00",Completed
+ORD-1022,2026-01-26,Harbor Logistics,orders@harborlogistics17.example,West,Pro Plan,2,"$4,800.00",Refunded
+ORD-1177,2026-05-09,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,2,"$1,344.00",Completed
+ORD-1309,2026-08-25,Silverline Capital,orders@silverlinecapital40.example,East,Starter Plan,3,"$2,178.00",Completed
+ORD-1207,2026-05-01,Granite Labs,orders@granitelabs8.example,East,Starter Plan,2,"$1,344.00",Completed
+ORD-1413,2026-10-12,Granite Capital,orders@granitecapital35.example,North,Starter Plan,2,"$1,524.00",Completed
+ORD-1045,2026-02-07,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,3,"$7,416.00",Completed
+ORD-1203,2026-05-07,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,1,2688,Completed
+ORD-1360,2026-09-15,Solstice Retail,orders@solsticeretail30.example,East,Starter Plan,3,"$2,232.00",Completed
+ORD-1099,03/19/2026,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,636,Completed
+ORD-1280,2026-07-23,Redwood Labs,orders@redwoodlabs0.example,north ,Starter Plan,2,1416,Completed
+ORD-1038,2026-01-11,Beacon Analytics,orders@beaconanalytics36.example,North,Pro Plan,2,"$4,800.00",Completed
+ORD-1031,2026-01-12,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,1,"$2,400.00",Completed
+ORD-1275,07/06/2026,Solstice Systems,orders@solsticesystems1.example,North,Support Add-on,3,"$1,062.00",Completed
+ORD-1363,2026-09-13,Solstice Works,orders@solsticeworks37.example,North,Starter Plan,2,1488,Completed
+ORD-1000,2026-01-22,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,2,1200,Completed
+ORD-1182,05/04/2026,Orchid Works,orders@orchidworks3.example,East,Support Add-on,2,$672.00,Completed
+ORD-1260,2026-07-20,Granite Labs,orders@granitelabs8.example,East,Starter Plan,1,$708.00,Completed
+ORD-1075,2026-02-16,Atlas Networks,orders@atlasnetworks33.example,West,Support Add-on,1,$309.00,Completed
+ORD-1131,04/23/2026,Orchid Works,orders@orchidworks3.example,,Pro Plan,3,"$7,848.00",Completed
+ORD-1352,2026-09-17,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,"$5,952.00",Completed
+ORD-1166,2026-04-07,Silverline Analytics,orders@silverlineanalytics14.example,North,Starter Plan,2,1308,Completed
+ORD-1194,05/27/2026,Summit Analytics,orders@summitanalytics22.example,East,Starter Plan,1,672,Completed
+ORD-1160,2026-04-10,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,"$1,962.00",Completed
+ORD-1097,2026-03-07,Atlas Analytics,orders@atlasanalytics19.example,East,Starter Plan,3,"$1,908.00",Completed
+ORD-1173,2026-05-20,Orchid Works,orders@orchidworks3.example,East,Pro Plan,3,"$8,064.00",Completed
+ORD-1161,2026-04-15,Ironwood Logistics,orders@ironwoodlogistics21.example,West,Pro Plan,1,2616,Completed
+ORD-1340,2026-09-22,Tidewater Labs,orders@tidewaterlabs9.example,,Pro Plan,3,"$8,928.00",Completed
+ORD-1359,09/16/2026,Juniper Networks,orders@junipernetworks39.example,East,Starter Plan,2,"$1,488.00",Pending
+ORD-1154,2026-04-13,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,"$2,616.00",Completed
+ORD-1176,05/21/2026,Orchid Works,orders@orchidworks3.example,East,Pro Plan,3,"$8,064.00",Completed
+ORD-1101,2026-03-02,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,1,$636.00,Completed
+ORD-1230,2026-06-02,Beacon Health,orders@beaconhealth20.example,West,Starter Plan,1,$690.00,Completed
+ORD-1278,07/16/2026,Silverline Works,orders@silverlineworks13.example,North,Support Add-on,1,$354.00,Refunded
+ORD-1072,2026-02-11,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,1,$618.00,Completed
+ORD-1355,2026-09-13,Orchid Works,orders@orchidworks3.example,East,Support Add-on,3,"$1,116.00",Completed
+ORD-1299,08/02/2026,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,3,8712,Completed
+ORD-1405,10/16/2026,Harbor Health,orders@harborhealth6.example,South,Pro Plan,3,"$9,144.00",Completed
+ORD-1281,2026-07-17,Tidewater Works,orders@tidewaterworks34.example,South,Support Add-on,2,708,Completed
+ORD-1371,2026-09-16,Northwind Logistics,orders@northwindlogistics38.example,West,Enterprise,3,"$66,960.00",Refunded
+ORD-1376,09/05/2026,Orchid Works,orders@orchidworks3.example,East,Support Add-on,2,744,Cancelled
+ORD-1313,2026-08-21,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,3,"$65,340.00",Completed
+ORD-1388,2026-10-08,Solstice Works,orders@solsticeworks37.example,North,Starter Plan,3,"$2,286.00",Completed
+ORD-1053,2026-02-13,Kestrel Works,orders@kestrelworks2.example,north ,Pro Plan,2,"$4,944.00",Completed
+ORD-1220,06/24/2026,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,2,$690.00,Completed
+ORD-1044,2026-02-12,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,2,"$4,944.00",Completed
+ORD-1260,2026-07-20,Granite Labs,orders@granitelabs8.example,East,Starter Plan,1,$708.00,Completed
+ORD-1036,2026-01-06,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,"$2,400.00",Completed
+ORD-1048,2026-02-21,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,1,2472,Completed
+ORD-1159,2026-04-09,Harbor Health,orders@harborhealth6.example,South,Starter Plan,2,1308,Completed
+ORD-1017,01/17/2026,Harbor Logistics,orders@harborlogistics17.example,West,Starter Plan,2,1200,Completed
+ORD-1256,2026-07-24,Meridian Labs,orders@meridianlabs23.example,north ,Pro Plan,2,"$5,664.00",Completed
+ORD-1142,2026-04-26,Solstice Systems,orders@solsticesystems1.example,North,Enterprise,2,39240,Completed
+ORD-1016,2026-01-26,Meridian Labs,orders@meridianlabs23.example,North,Pro Plan,1,"$2,400.00",Refunded
+ORD-1292,07/22/2026,Lumen Health,orders@lumenhealth5.example,South,Pro Plan,1,"$2,832.00",Completed
+ORD-1001,2026-01-08,Northwind Logistics,orders@northwindlogistics38.example,West,Pro Plan,2,4800,Completed
+ORD-1029,2026-01-23,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,"$1,800.00",Completed
+ORD-1262,2026-07-15,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,2124,Completed
+ORD-1102,03/13/2026,Northwind Logistics,orders@northwindlogistics38.example,West,Pro Plan,2,"$5,088.00",Completed
+ORD-1033,2026-01-14,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,"$1,800.00",Completed
+ORD-1093,2026-03-11,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,2,"$1,272.00",Refunded
+ORD-1304,2026-08-15,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,3,"$8,712.00",Refunded
+ORD-1119,2026-03-15,Cobalt Works,orders@cobaltworks10.example,West,Starter Plan,2,"$1,272.00",Completed
+ORD-1132,2026-04-22,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,3,"$7,848.00",Refunded
+ORD-1320,08/27/2026,Solstice Systems,orders@solsticesystems1.example,north ,Support Add-on,1,$363.00,Completed
+ORD-1056,2026-02-26,Orchid Works,orders@orchidworks3.example,East,Pro Plan,1,"$2,472.00",Completed
+ORD-1003,2026-01-07,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,3,7200,Completed
+ORD-1009,01/12/2026,Meridian Labs,orders@meridianlabs23.example,north ,Starter Plan,1,600,Completed
+ORD-1395,2026-10-09,Solstice Systems,orders@solsticesystems1.example,north ,Starter Plan,1,$762.00,Completed
+ORD-1037,2026-01-26,Summit Analytics,orders@summitanalytics22.example,East,Starter Plan,3,1800,Refunded
+ORD-1074,2026-02-19,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,$618.00,Completed
+ORD-1186,2026-05-04,Atlas Labs,orders@atlaslabs18.example,East,Pro Plan,2,5376,Completed
+ORD-1336,09/10/2026,Ironwood Logistics,orders@ironwoodlogistics21.example,West,Support Add-on,1,$372.00,Completed
+ORD-1271,07/17/2026,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,5664,Completed
+ORD-1026,2026-01-07,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,"$4,800.00",Completed
+ORD-1051,2026-02-01,Orchid Works,orders@orchidworks3.example,East,Starter Plan,3,"$1,854.00",Completed
+ORD-1151,2026-04-27,Kestrel Works,orders@kestrelworks2.example,north ,Pro Plan,2,"$5,232.00",Completed
+ORD-1055,2026-02-26,Tidewater Works,orders@tidewaterworks28.example,West,Pro Plan,3,7416,Completed
+ORD-1250,2026-06-15,Redwood Labs,orders@redwoodlabs0.example,north ,Starter Plan,1,690,Completed
+ORD-1011,01/09/2026,Juniper Systems,orders@junipersystems4.example,north ,Support Add-on,3,900,Completed
+ORD-1414,2026-10-17,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,2286,Refunded
+ORD-1127,04/19/2026,Redwood Labs,orders@redwoodlabs0.example,north ,Support Add-on,2,$654.00,Completed
+ORD-1179,05/05/2026,Silverline Works,orders@silverlineworks13.example,North,Starter Plan,2,"$1,344.00",Completed
+ORD-1110,2026-03-02,Lumen Logistics,orders@lumenlogistics41.example,North,Starter Plan,1,636,Completed
+ORD-1365,2026-09-16,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,2,5952,Pending
+ORD-1387,10/21/2026,Orchid Works,orders@orchidworks3.example,East,Pro Plan,1,3048,Completed
+ORD-1140,2026-04-13,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,3,"$7,848.00",Completed
+ORD-1321,2026-08-03,Silverline Capital,orders@silverlinecapital40.example,East,Pro Plan,2,5808,Completed
+ORD-1339,2026-09-06,Beacon Analytics,orders@beaconanalytics36.example,North,Pro Plan,1,"$2,976.00",Completed
+ORD-1302,2026-08-12,Silverline Logistics,orders@silverlinelogistics29.example,East,Pro Plan,2,5808,Completed
+ORD-1249,2026-06-07,Orchid Works,orders@orchidworks3.example,East,Pro Plan,2,"$5,520.00",Completed
+ORD-1153,2026-04-10,Summit Analytics,orders@summitanalytics22.example,East,Pro Plan,2,"$5,232.00",Completed
+ORD-1340,2026-09-22,Tidewater Labs,orders@tidewaterlabs9.example,,Pro Plan,3,"$8,928.00",Completed
+ORD-1214,2026-06-20,Cobalt Networks,orders@cobaltnetworks31.example,north ,Starter Plan,1,$690.00,Completed
+ORD-1212,06/12/2026,Orchid Works,orders@orchidworks3.example,East,Pro Plan,2,5520,Completed
+ORD-1215,2026-06-07,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,1,690,Completed
+ORD-1139,2026-04-24,Atlas Networks,orders@atlasnetworks24.example,,Enterprise,2,"$39,240.00",Completed
+ORD-1331,2026-08-01,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,2,"$1,452.00",Completed
+ORD-1325,2026-08-26,Juniper Networks,orders@junipernetworks39.example,East,Pro Plan,1,2904,Completed
+ORD-1238,2026-06-27,Atlas Networks,orders@atlasnetworks33.example,West,Starter Plan,1,$690.00,Completed
+ORD-1108,2026-03-24,Silverline Capital,orders@silverlinecapital40.example,East,Pro Plan,1,"$2,544.00",Completed
+ORD-1163,04/17/2026,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,1962,Completed
+ORD-1201,2026-05-17,Solstice Works,orders@solsticeworks37.example,North,Enterprise,2,"$40,320.00",Completed
+ORD-1219,2026-06-24,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,3,"$1,035.00",Completed
+ORD-1010,2026-01-09,Orchid Works,orders@orchidworks3.example,East,Starter Plan,3,1800,Completed
+ORD-1087,03/06/2026,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,1,19080,Completed
+ORD-1145,2026-04-20,Granite Capital,orders@granitecapital35.example,North,Enterprise,3,"$58,860.00",Completed
+ORD-1111,2026-03-01,Beacon Health,orders@beaconhealth20.example,West,Enterprise,3,"$57,240.00",Completed
+ORD-1345,2026-09-24,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,$744.00,Completed
+ORD-1314,2026-08-16,Orchid Works,orders@orchidworks3.example,East,Support Add-on,1,$363.00,Cancelled
+ORD-1174,2026-05-21,Tidewater Works,orders@tidewaterworks28.example,West,Starter Plan,3,"$2,016.00",Completed
+ORD-1208,05/21/2026,Ironwood Logistics,orders@ironwoodlogistics21.example,West,Pro Plan,2,5376,Completed
+ORD-1367,2026-09-22,Tidewater Works,orders@tidewaterworks28.example,West,Starter Plan,2,1488,Completed
+ORD-1410,2026-10-25,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,1,"$3,048.00",Completed
+ORD-1232,2026-06-12,Beacon Analytics,orders@beaconanalytics36.example,North,Starter Plan,3,"$2,070.00",Cancelled
+ORD-1287,2026-07-22,Atlas Analytics,orders@atlasanalytics19.example,east ,Starter Plan,1,708,Completed
+ORD-1028,2026-01-14,Atlas Analytics,orders@atlasanalytics19.example,east ,Pro Plan,1,"$2,400.00",Completed
+ORD-1396,2026-10-18,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,$762.00,Completed
+ORD-1083,2026-02-24,Granite Labs,orders@granitelabs8.example,East,Support Add-on,2,$618.00,Completed
+ORD-1100,2026-03-08,Atlas Networks,orders@atlasnetworks33.example,West,Pro Plan,3,7632,Completed
+ORD-1225,2026-06-22,Solstice Systems,orders@solsticesystems1.example,North,Support Add-on,3,"$1,035.00",Refunded
+ORD-1005,2026-01-14,Atlas Analytics,orders@atlasanalytics19.example,east ,Starter Plan,2,"$1,200.00",Completed
+ORD-1418,2026-10-26,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,1,22860,Completed
+ORD-1398,2026-10-17,Solstice Systems,orders@solsticesystems1.example,North,Support Add-on,1,$381.00,Completed
+ORD-1084,2026-03-18,Harbor Logistics,orders@harborlogistics17.example,West,Starter Plan,1,$636.00,Completed
+ORD-1402,2026-10-14,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,$762.00,Completed
+ORD-1350,2026-09-14,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,"$5,952.00",Completed
+ORD-1180,2026-05-04,Solstice Systems,orders@solsticesystems1.example,,Starter Plan,2,1344,Completed
+ORD-1235,2026-06-06,Cobalt Works,orders@cobaltworks25.example,East,Support Add-on,2,$690.00,Completed
+ORD-1078,2026-02-20,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,2,"$37,080.00",Completed
+ORD-1175,2026-05-20,Atlas Labs,orders@atlaslabs18.example,East,Starter Plan,1,$672.00,Refunded
+ORD-1023,2026-01-02,Ironwood Logistics,orders@ironwoodlogistics21.example,,Pro Plan,1,"$2,400.00",Refunded
+ORD-1150,2026-04-04,Redwood Labs,orders@redwoodlabs0.example,North,Enterprise,3,"$58,860.00",Completed
+ORD-1408,2026-10-22,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,"$1,524.00",Pending
+ORD-1096,03/26/2026,Solstice Systems,orders@solsticesystems1.example,north ,Starter Plan,1,$636.00,Completed
+ORD-1252,2026-07-14,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,3,"$8,496.00",Pending
+ORD-1183,05/14/2026,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,2016,Completed
+ORD-1171,2026-05-12,Harbor Logistics,orders@harborlogistics17.example,West,Starter Plan,1,672,Completed
+ORD-1086,03/18/2026,Atlas Labs,orders@atlaslabs18.example,East,Pro Plan,2,"$5,088.00",Completed
+ORD-1077,2026-02-08,Atlas Networks,orders@atlasnetworks24.example,West,Starter Plan,1,$618.00,Refunded
+ORD-1080,2026-02-21,Orchid Works,orders@orchidworks3.example,East,Support Add-on,2,618,Completed
+ORD-1114,2026-03-14,Orchid Works,orders@orchidworks3.example,East,Pro Plan,3,"$7,632.00",Pending
+ORD-1180,2026-05-04,Solstice Systems,orders@solsticesystems1.example,,Starter Plan,2,1344,Completed
+ORD-1361,2026-09-12,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,$744.00,Completed
+ORD-1004,2026-01-21,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,"$1,800.00",Completed
+ORD-1417,2026-10-10,Silverline Logistics,orders@silverlinelogistics29.example,East,Starter Plan,1,$762.00,Completed
+ORD-1126,2026-04-21,Tidewater Works,orders@tidewaterworks34.example,South,Enterprise,1,"$19,620.00",Pending
+ORD-1192,2026-05-14,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,"$2,016.00",Completed
+ORD-1041,2026-01-22,Meridian Labs,orders@meridianlabs11.example,West,Starter Plan,3,"$1,800.00",Completed
+ORD-1098,2026-03-20,Silverline Capital,orders@silverlinecapital40.example,East,Pro Plan,2,5088,Completed
+ORD-1318,08/06/2026,Redwood Networks,orders@redwoodnetworks27.example,South,Pro Plan,1,2904,Completed
+ORD-1190,2026-05-12,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,"$1,344.00",Completed
+ORD-1191,2026-05-14,Lumen Logistics,orders@lumenlogistics41.example,North,Starter Plan,3,"$2,016.00",Completed
+ORD-1064,2026-02-21,Solstice Networks,orders@solsticenetworks32.example,East,Pro Plan,1,"$2,472.00",Completed
+ORD-1301,2026-08-09,Redwood Labs,orders@redwoodlabs0.example,North,Pro Plan,1,"$2,904.00",Completed
+ORD-1057,2026-02-20,Redwood Labs,orders@redwoodlabs0.example,north ,Starter Plan,1,$618.00,Completed
+ORD-1065,2026-02-09,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,"$1,236.00",Completed
+ORD-1394,2026-10-02,Atlas Analytics,orders@atlasanalytics19.example,East,Starter Plan,3,"$2,286.00",Completed
+ORD-1223,06/08/2026,Silverline Works,orders@silverlineworks13.example,north ,Support Add-on,2,$690.00,Completed
+ORD-1374,2026-09-17,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,3,"$8,928.00",Completed
+ORD-1265,2026-07-16,Atlas Analytics,orders@atlasanalytics19.example,East,Starter Plan,3,2124,Completed
+ORD-1266,07/27/2026,Cobalt Networks,orders@cobaltnetworks31.example,North,Starter Plan,3,"$2,124.00",Completed
+ORD-1375,2026-09-12,Granite Capital,orders@granitecapital35.example,North,Support Add-on,2,$744.00,Pending
+ORD-1306,08/11/2026,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,2,"$1,452.00",Completed
+ORD-1243,2026-06-17,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,3,"$8,280.00",Completed
+ORD-1357,09/15/2026,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,$744.00,Completed
+ORD-1039,2026-01-11,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,2,$600.00,Completed
+ORD-1122,2026-03-11,Orchid Works,orders@orchidworks3.example,East,Pro Plan,3,"$7,632.00",Completed
+ORD-1392,10/23/2026,Atlas Analytics,orders@atlasanalytics19.example,East,Starter Plan,3,2286,Completed
+ORD-1349,2026-09-03,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,"$2,232.00",Cancelled
+ORD-1018,01/24/2026,Granite Capital,orders@granitecapital35.example,North,Starter Plan,1,$600.00,Completed
+ORD-1035,2026-01-17,Meridian Labs,orders@meridianlabs23.example,North,Pro Plan,2,4800,Cancelled
+ORD-1076,2026-02-11,Summit Capital,orders@summitcapital12.example,North,Enterprise,2,"$37,080.00",Completed
+ORD-1068,2026-02-19,Solstice Systems,orders@solsticesystems1.example,North,Support Add-on,1,$309.00,Completed
+ORD-1316,2026-08-20,Atlas Analytics,orders@atlasanalytics19.example,East,Support Add-on,2,726,Completed
+ORD-1202,2026-05-05,Tidewater Works,orders@tidewaterworks28.example,West,Starter Plan,2,"$1,344.00",Completed
+ORD-1188,2026-05-19,Orchid Works,orders@orchidworks3.example,East,Pro Plan,2,"$5,376.00",Completed
+ORD-1244,06/13/2026,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,2,"$5,520.00",Cancelled
+ORD-1335,2026-08-12,Silverline Capital,orders@silverlinecapital40.example,East,Pro Plan,3,8712,Completed
+ORD-1206,2026-05-05,Beacon Health,orders@beaconhealth20.example,West,Pro Plan,3,"$8,064.00",Cancelled
+ORD-1158,2026-04-11,Meridian Labs,orders@meridianlabs23.example,North,Pro Plan,2,"$5,232.00",Completed
+ORD-1277,2026-07-14,Atlas Analytics,orders@atlasanalytics19.example,East,Pro Plan,1,"$2,832.00",Completed
+ORD-1061,2026-02-04,Redwood Networks,orders@redwoodnetworks27.example,South,Starter Plan,1,$618.00,Completed
+ORD-1385,2026-10-05,Solstice Works,orders@solsticeworks37.example,North,Starter Plan,1,$762.00,Completed
+ORD-1135,2026-04-17,Redwood Labs,orders@redwoodlabs0.example,North,Support Add-on,1,$327.00,Completed
+ORD-1143,2026-04-07,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,"$2,616.00",Completed
+ORD-1040,2026-01-19,Cobalt Works,orders@cobaltworks25.example,East,Starter Plan,1,$600.00,Completed
+ORD-1170,05/18/2026,Cobalt Networks,orders@cobaltnetworks31.example,North,Enterprise,2,"$40,320.00",Completed
+ORD-1390,2026-10-14,Atlas Works,orders@atlasworks26.example,East,Starter Plan,2,1524,Completed
+ORD-1130,2026-04-19,Tidewater Works,orders@tidewaterworks34.example,South,Support Add-on,2,$654.00,Completed
+ORD-1234,2026-06-08,Beacon Analytics,orders@beaconanalytics36.example,North,Support Add-on,1,$345.00,Refunded
+ORD-1399,10/22/2026,Redwood Networks,orders@redwoodnetworks27.example,South,Support Add-on,2,$762.00,Completed
+ORD-1069,2026-02-20,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,3,1854,Completed
+ORD-1210,2026-06-07,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,2,1380,Completed
+ORD-1317,2026-08-19,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,"$2,904.00",Completed
+ORD-1247,2026-06-09,Redwood Labs,orders@redwoodlabs0.example,North,Support Add-on,1,$345.00,Refunded
+ORD-1050,2026-02-14,Atlas Networks,orders@atlasnetworks24.example,West,Starter Plan,3,"$1,854.00",Pending
+ORD-1274,2026-07-01,Granite Labs,orders@granitelabs8.example,East,Support Add-on,2,708,Completed
+ORD-1415,2026-10-26,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,3,"$2,286.00",Pending
+ORD-1354,2026-09-03,Solstice Systems,orders@solsticesystems1.example,North,Support Add-on,1,372,Completed
+ORD-1046,2026-02-04,Granite Labs,orders@granitelabs8.example,East,Starter Plan,2,1236,Completed
+ORD-1351,2026-09-18,Ironwood Logistics,orders@ironwoodlogistics21.example,West,Starter Plan,3,"$2,232.00",Completed
+ORD-1282,2026-07-14,Atlas Networks,orders@atlasnetworks24.example,West,Pro Plan,3,"$8,496.00",Completed
+ORD-1123,03/08/2026,Silverline Works,orders@silverlineworks13.example,North,Starter Plan,3,"$1,908.00",Cancelled
+ORD-1255,2026-07-26,Redwood Labs,orders@redwoodlabs0.example,,Support Add-on,1,354,Completed
+ORD-1221,2026-06-14,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,2,$690.00,Completed
+ORD-1379,10/13/2026,Lumen Logistics,orders@lumenlogistics41.example,North,Support Add-on,2,762,Completed
+ORD-1344,2026-09-24,Kestrel Works,orders@kestrelworks2.example,North,Enterprise,2,"$44,640.00",Pending
+ORD-1377,2026-09-20,Tidewater Labs,orders@tidewaterlabs9.example,North,Pro Plan,3,"$8,928.00",Completed
+ORD-1184,2026-05-23,Harbor Health,orders@harborhealth6.example,south ,Starter Plan,2,"$1,344.00",Pending
+ORD-1217,2026-06-08,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,1,"$2,760.00",Completed
+ORD-1296,2026-08-21,Atlas Works,orders@atlasworks26.example,East,Support Add-on,1,$363.00,Completed
+ORD-1066,2026-02-12,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,3,927,Refunded
+ORD-1368,2026-09-23,Northwind Analytics,orders@northwindanalytics7.example,North,Pro Plan,3,8928,Completed
+ORD-1378,2026-10-25,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,$762.00,Completed
+ORD-1242,2026-06-05,Beacon Analytics,orders@beaconanalytics36.example,North,Starter Plan,1,690,Completed
+ORD-1113,03/11/2026,Cobalt Works,orders@cobaltworks25.example,East,Starter Plan,1,636,Completed
+ORD-1128,2026-04-12,Atlas Labs,orders@atlaslabs18.example,East,Pro Plan,1,2616,Completed
+ORD-1347,2026-09-25,Harbor Health,orders@harborhealth6.example,South,Enterprise,3,"$66,960.00",Completed
+ORD-1021,2026-01-11,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,"$1,800.00",Completed
+ORD-1070,2026-02-05,Atlas Labs,orders@atlaslabs18.example,East,Pro Plan,1,"$2,472.00",Completed
+ORD-1006,2026-01-15,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,1,"$2,400.00",Completed
+ORD-1079,2026-02-08,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,$618.00,Completed
+ORD-1025,01/04/2026,Orchid Works,orders@orchidworks3.example,East,Support Add-on,1,$300.00,Completed
+ORD-1404,2026-10-02,Tidewater Labs,orders@tidewaterlabs9.example,North,Pro Plan,3,9144,Completed
+ORD-1121,2026-03-05,Redwood Labs,orders@redwoodlabs0.example,north ,Pro Plan,3,"$7,632.00",Cancelled
+ORD-1092,03/06/2026,Beacon Logistics,orders@beaconlogistics16.example,South,Support Add-on,3,954,Completed
+ORD-1346,09/25/2026,Kestrel Works,orders@kestrelworks2.example,North,Starter Plan,3,2232,Completed
+ORD-1088,2026-03-18,Orchid Works,orders@orchidworks3.example,East,Starter Plan,3,"$1,908.00",Refunded
+ORD-1295,2026-08-18,Solstice Networks,orders@solsticenetworks32.example,East,Starter Plan,3,"$2,178.00",Pending
+ORD-1116,2026-03-10,Solstice Networks,orders@solsticenetworks32.example,east ,Starter Plan,3,1908,Completed
+ORD-1052,2026-02-19,Atlas Networks,orders@atlasnetworks24.example,West,Pro Plan,2,"$4,944.00",Completed
+ORD-1324,2026-08-07,Atlas Networks,orders@atlasnetworks33.example,West,Enterprise,3,"$65,340.00",Completed
+ORD-1382,2026-10-27,Juniper Systems,orders@junipersystems4.example,North,Pro Plan,2,"$6,096.00",Completed
+ORD-1273,07/07/2026,Solstice Systems,orders@solsticesystems1.example,North,Pro Plan,3,"$8,496.00",Completed
+ORD-1156,2026-04-14,Orchid Works,orders@orchidworks3.example,East,Pro Plan,1,"$2,616.00",Completed
+ORD-1054,2026-02-19,Redwood Labs,orders@redwoodlabs0.example,north ,Starter Plan,1,$618.00,Completed
+ORD-1370,2026-09-02,Summit Analytics,orders@summitanalytics22.example,East,Pro Plan,1,"$2,976.00",Completed
+ORD-1270,2026-07-26,Atlas Labs,orders@atlaslabs18.example,East,Pro Plan,1,"$2,832.00",Completed
+ORD-1257,2026-07-04,Kestrel Works,orders@kestrelworks2.example,North,Pro Plan,1,"$2,832.00",Completed
+ORD-1012,2026-01-05,Atlas Networks,orders@atlasnetworks24.example,West,Pro Plan,1,2400,Completed
+ORD-1071,2026-02-11,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,2,618,Completed
+ORD-1328,2026-08-01,Granite Capital,orders@granitecapital35.example,North,Support Add-on,1,$363.00,Completed
+ORD-1419,2026-10-20,Juniper Networks,orders@junipernetworks39.example,East,Pro Plan,3,9144,Refunded
+ORD-1343,09/26/2026,Atlas Works,orders@atlasworks26.example,East,Starter Plan,1,$744.00,Completed
+ORD-1366,09/07/2026,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,3,"$1,116.00",Completed
+ORD-1329,2026-08-22,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,"$1,452.00",Completed
+ORD-1389,10/14/2026,Meridian Labs,orders@meridianlabs23.example,North,Starter Plan,1,$762.00,Pending
+ORD-1334,2026-08-02,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,2,$726.00,Refunded
+ORD-1118,03/20/2026,Solstice Systems,orders@solsticesystems1.example,north ,Pro Plan,2,"$5,088.00",Pending
+ORD-1381,10/27/2026,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,2,762,Completed
+ORD-1204,2026-05-12,Meridian Labs,orders@meridianlabs23.example,North,Starter Plan,1,$672.00,Pending
+ORD-1236,2026-06-06,Granite Capital,orders@granitecapital35.example,north ,Pro Plan,3,"$8,280.00",Completed
+ORD-1195,05/11/2026,Beacon Logistics,orders@beaconlogistics16.example,South,Starter Plan,1,672,Completed
+ORD-1157,2026-04-25,Solstice Networks,orders@solsticenetworks32.example,east ,Pro Plan,3,7848,Completed
+ORD-1285,2026-07-17,Summit Analytics,orders@summitanalytics22.example,East,Support Add-on,3,"$1,062.00",Cancelled
+ORD-1185,2026-05-13,Orchid Works,orders@orchidworks3.example,East,Pro Plan,3,8064,Pending
+ORD-1380,2026-10-24,Juniper Networks,orders@junipernetworks39.example,East,Starter Plan,3,"$2,286.00",Completed
+ORD-1199,2026-05-12,Beacon Health,orders@beaconhealth20.example,West,Starter Plan,3,"$2,016.00",Completed
+ORD-1264,2026-07-17,Orchid Works,orders@orchidworks3.example,East,Starter Plan,1,708,Completed
+ORD-1081,2026-02-01,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,618,Pending
+ORD-1058,02/16/2026,Orchid Works,orders@orchidworks3.example,East,Pro Plan,1,"$2,472.00",Cancelled
+ORD-1120,2026-03-16,Solstice Systems,orders@solsticesystems1.example,North,Enterprise,2,38160,Completed
+ORD-1284,2026-07-16,Silverline Capital,orders@silverlinecapital40.example,East,Starter Plan,3,"$2,124.00",Completed
+ORD-1115,2026-03-17,Solstice Systems,orders@solsticesystems1.example,North,Starter Plan,3,"$1,908.00",Completed
+ORD-1062,2026-02-21,Kestrel Works,orders@kestrelworks2.example,North,Support Add-on,3,927,Completed
+ORD-1063,02/19/2026,Redwood Labs,orders@redwoodlabs0.example,North,Starter Plan,1,$618.00,Completed
+ORD-1297,2026-08-02,Solstice Systems,orders@solsticesystems1.example,North,Support Add-on,1,$363.00,Completed
+ORD-1090,2026-03-22,Orchid Works,orders@orchidworks3.example,East,Starter Plan,2,1272,Completed
